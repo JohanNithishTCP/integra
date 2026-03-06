@@ -1,12 +1,18 @@
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, CircleUserRound, Search, User } from "lucide-react";
 
 export default function Header() {
     return (
         <header className="relative w-full px-4 mx-auto z-50 pt-2 lg:px-12">
-            <div className="flex justify-start px-8 py-2 gap-6 text-[11px] font-semibold text-zinc-500 tracking-wide">
-                <a href="#" className="hover:text-zinc-800 transition-colors">Resources & Support</a>
-                <a href="#" className="hover:text-zinc-800 transition-colors">Careers</a>
-                <a href="#" className="hover:text-zinc-800 transition-colors">Investors</a>
+            <div className="flex justify-between px-8 py-2 gap-6 text-[11px] font-semibold text-zinc-500 tracking-wide">
+                <div className="flex justify-start px-8 py-2 gap-6">
+                    <a href="#" className="hover:text-zinc-800 transition-colors">Resources & Support</a>
+                    <a href="#" className="hover:text-zinc-800 transition-colors">Careers</a>
+                    <a href="#" className="hover:text-zinc-800 transition-colors">Investors</a>
+                </div>
+                <div className="flex justify-start px-8 py-2 gap-6">
+                    <Search />
+                    <CircleUserRound />
+                </div>
             </div>
 
             <div className="bg-white rounded-full border border-[#43C056] px-6 py-2 flex items-center justify-between shadow-sm">

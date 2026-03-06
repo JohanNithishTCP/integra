@@ -7,7 +7,14 @@ export default function ESGSection() {
             <div className="w-full md:w-[50%] aspect-[4/3] bg-zinc-700 rounded-[2rem] overflow-hidden relative shadow-lg">
                 {/* Placeholder for the black and white clinical image */}
                 <div className="absolute inset-0 flex items-center justify-center text-zinc-400 bg-zinc-800">
-                    <img src="/home/environmental.png" alt="Environmental" className="w-full h-full object-cover" />
+                    <video
+                        src="https://cdn.clinicalvisuals.com/animations/videos/ent/otitis_media/hls.m3u8"
+                        autoPlay
+                        muted
+                        loop
+                        playsInline
+                        className="w-full h-full object-cover"
+                    />
                 </div>
             </div>
 
@@ -24,7 +31,7 @@ export default function ESGSection() {
                 <p className="text-[16px] text-zinc-600 mb-4 leading-[1.7]">
                     In all that we do, we are unwavering in our commitment to excellence. We live this vision every day by being supportive, transparent and accountable to our stakeholders, including healthcare providers and their patients, our colleagues, suppliers, and other business partners and all the communities we operate in and serve.
                 </p>
-                <p className="text-[13px] text-zinc-600 mb-8 leading-[1.7]">
+                <p className="text-[16px] text-zinc-600 mb-8 leading-[1.7]">
                     Improving the lives of patients around the world is our driving force. Through technologies that transform care, we restore health. Product safety, patient welfare, community relations, and affordability and access matter deeply to Integra and we are laser-focused on continuous improvement in these areas.
                 </p>
 

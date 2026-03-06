@@ -10,26 +10,31 @@ export default function ServicesSection() {
         {
             id: "01",
             title: "Neurology",
+            img: "/home/service-1.png",
             description: "We are the global leader in neurosurgery, offering a broad portfolio of products and solutions for dural access and repair, cerebral spinal fluid management and neuro-critical care.",
         },
         {
             id: "02",
             title: "Wound Reconstruction and Care",
+            img: "/home/service-2.png",
             description: "Integra offers a broad portfolio addressing a full spectrum of needs when managing complex wounds. Learn more about our comprehensive solutions in tissue regeneration and advanced wound care.",
         },
         {
             id: "03",
             title: "Surgical Reconstruction",
+            img: "/home/service-3.png",
             description: "Explore Integra's advanced solutions for plastic and reconstructive surgery, complex hernias, as well as nerve and tendon repair and protection.",
         },
         {
             id: "04",
             title: "Ear, Nose and Throat",
+            img: "/home/service-4.png",
             description: "Partnering with physicians to deliver new technology that enables safe, fast and effective treatments in ENT.",
         },
         {
             id: "05",
             title: "Surgical Instrumentation and Lightning",
+            img: "/home/service-5.png",
             description: "Partnering with physicians to deliver new technology that enables safe, fast and effective treatments in ENT.",
         }
     ];
@@ -70,7 +75,7 @@ export default function ServicesSection() {
                                 <button
                                     onClick={() => setOpenIndex(isOpen ? -1 : index)}
                                     className={`w-full flex items-center text-left transition-all duration-300 py-6 px-1 lg:px-6
-                    ${isOpen ? "bg-[#00A150] text-white" : "hover:bg-black/5 text-zinc-900"}
+                    ${isOpen ? "bg-[linear-gradient(90deg,#00A551_62.98%,#BAFFB4_100%)] text-white" : "hover:bg-black/5 text-zinc-900"}
                   `}
                                 >
                                     <div className="w-[45%] md:w-[35%] font-bold text-[24px] pr-4">
@@ -83,7 +88,7 @@ export default function ServicesSection() {
                                     </div>
                                     <div className="w-[10%] flex justify-end">
                                         <div className={`w-9 h-9 rounded-full border flex items-center justify-center transition-colors 
-                      ${isOpen ? "border-white/40 bg-white/20" : "border-zinc-400"}
+                      ${isOpen ? "border-white/40 bg-[#00A150] " : "border-zinc-400 "}
                     `}>
                                             {isOpen ? (
                                                 <ArrowRight className="w-4 h-4 text-white" />
@@ -101,7 +106,7 @@ export default function ServicesSection() {
                                 >
                                     <div className="w-full h-64 md:h-[350px] bg-zinc-300 relative">
                                         <div className="absolute inset-0 flex items-center justify-center text-zinc-600 bg-black/10">
-                                            <img src="/home/service-1.jpg" alt="Services" className="w-full h-full object-cover" />
+                                            <img src={service.img} alt="Services" className="w-full h-full object-cover" />
                                         </div>
                                     </div>
                                 </div>

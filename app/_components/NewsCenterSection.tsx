@@ -15,8 +15,8 @@ export default function NewsCenterSection() {
                     Fourth Quarter and Full-Year<br />
                     2025 Financial Results
                 </h2>
-                <p className="text-[16px] text-zinc-600 mb-10 leading-[1.8] pr-4">
-                    In the fourth quarter, we drove tangible operational progress while continuing to deliver for our customers and patients," said Mojdeh Poul, president and chief executive officer. "During 2025, we further strengthened our quality management system, advanced our Compliance Master Plan, and progressed execution of our remediation work. Our operational and execution focus resulted in significant outcomes in key areas, namely Integra Skin supply reliability, healthier safety stock levels across our portfolio, and early relaunch of PriMatrix and Durepair.
+                <p className="text-[16px] text-zinc-600 mb-10 leading-[1.8] pr-4 text-justify">
+                    In the fourth quarter, we drove tangible operational progress while continuing to deliver for our customers and patients,” said Mojdeh Poul, president and chief executive officer. “During 2025, we further strengthened our quality management system, advanced our Compliance Master Plan, and progressed execution of our remediation work. Our operational and execution focus resulted in significant outcomes in key areas, namely Integra Skin supply reliability, healthier safety stock levels across our portfolio, and early relaunch of PriMatrix and Durepair.
                 </p>
 
                 <button className="group pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[14px] font-semibold flex items-center gap-4 transition-colors shadow-md w-fit">
@@ -29,10 +29,14 @@ export default function NewsCenterSection() {
 
             {/* Image Side */}
             <div className="w-full md:w-[50%] aspect-[4/3] bg-zinc-200 rounded-[2rem] overflow-hidden relative shadow-lg">
-                {/* Placeholder for the blue business chart image */}
-                <div className="absolute inset-0 flex items-center justify-center text-zinc-400 bg-zinc-800">
-                    [Image Placeholder: Business Chart graph]
-                </div>
+                <video
+                    src="https://cdn.clinicalvisuals.com/animations/videos/ent/nasal_obstruction/hls.m3u8"
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    className="w-full h-full object-cover"
+                />
             </div>
         </section>
     );

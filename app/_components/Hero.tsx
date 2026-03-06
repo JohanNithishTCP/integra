@@ -5,10 +5,7 @@ import { ChevronRight, ChevronLeft, ChevronsDown } from "lucide-react";
 
 // Add your video URLs here
 const heroVideos = [
-    "https://cdn.clinicalvisuals.com/medical/gynhealth/gynecology.webm",
-    "https://cdn.clinicalvisuals.com/medical/gynhealth/obstetrics.webm",
-    "https://cdn.clinicalvisuals.com/medical/gynhealth/infertility.webm",
-    "https://cdn.clinicalvisuals.com/medical/gynhealth/breast_symptoms.webm",
+    "https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8"
 ];
 
 export default function Hero() {
@@ -40,7 +37,7 @@ export default function Hero() {
                     className="absolute inset-0 w-full h-full object-cover z-0"
                 />
                 {/* Dark gradient overlay */}
-                <div className="absolute inset-0 bg-gradient-to-r from-[#011B55]/80 via-[#023399]/50 to-transparent z-10" />
+                {/* <div className="absolute inset-0 bg-gradient-to-r from-[#011B55]/80 via-[#023399]/50 to-transparent z-10" /> */}
             </div>
 
             {/* Content */}
