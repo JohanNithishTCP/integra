@@ -2,7 +2,7 @@ import { ArrowRight, Linkedin, Youtube, Instagram, Twitter } from "lucide-react"
 
 export default function Footer() {
     return (
-        <footer className="relative w-full bg-[#0E1513] text-white pt-24 pb-12 px-8 overflow-hidden">
+        <footer className="relative w-full bg-[#0E1513] text-white pt-16 md:pt-24 pb-8 md:pb-12 px-4 md:px-8 overflow-hidden">
             {/* Background Decoratives (Subtle stars/shapes) */}
             <div className="absolute top-0 right-0 pointer-events-none">
                 <img src="/home/footer-bg.png" alt="Asterisk" className="w-45" />
@@ -14,8 +14,8 @@ export default function Footer() {
 
             <div className="max-w-[1440px] w-full mx-auto relative z-10 flex flex-col md:flex-row gap-16 md:gap-8 justify-between">
                 {/* Left Side - CTA & Newsletter */}
-                <div className="w-full md:w-[45%] flex flex-col items-start pr-10">
-                    <h2 className="text-[32px] md:text-[40px] font-bold text-white leading-[1.1] tracking-tight mb-8">
+                <div data-aos="fade-right" className="w-full md:w-[45%] flex flex-col items-start pr-0 md:pr-10">
+                    <h2 className="text-[28px] md:text-[40px] font-bold text-white leading-[1.2] tracking-tight mb-6 md:mb-8 mt-10 md:mt-0">
                         ENHANCE BEAUTY, BOOST<br />
                         CONFIDENCE, START TODAY!
                     </h2>
@@ -55,7 +55,7 @@ export default function Footer() {
                 </div>
 
                 {/* Right Side - Links Grid */}
-                <div className="w-full md:w-[55%] grid grid-cols-2 lg:grid-cols-3 gap-8">
+                <div data-aos="fade-left" data-aos-delay="200" className="w-full md:w-[55%] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 md:gap-8">
                     <div className="flex flex-col gap-5">
                         <h4 className="text-[16px] font-bold text-white mb-2">Company</h4>
                         <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Careers</a>
@@ -85,9 +85,9 @@ export default function Footer() {
                 </div>
 
                 {/* Logo Bottom Right */}
-                <div className="absolute bottom-0 right-10 flex items-center justify-end">
+                <div data-aos="zoom-in" data-aos-delay="400" className="relative md:absolute mt-8 md:mt-0 md:bottom-0 md:right-10 flex items-center justify-start md:justify-end">
                     <div className="flex items-center gap-2">
-                        <img src="/logo-white.png" alt="Logo" className="w-48" />
+                        <img src="/logo-white.png" alt="Logo" className="w-40 md:w-48" />
                     </div>
                 </div>
             </div>

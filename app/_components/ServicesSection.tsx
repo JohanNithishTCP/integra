@@ -40,7 +40,7 @@ export default function ServicesSection() {
     ];
 
     return (
-        <section className="relative w-full bg-[#EAF8F1] py-24 px-8 overflow-hidden">
+        <section className="relative w-full bg-[#EAF8F1] py-16 md:py-24 px-4 md:px-8 overflow-hidden">
             {/* Decorative Asterisks */}
             <div className="absolute top-12 left-12 opacity-80 z-0">
                 <img src="/home/star-l.png" alt="Asterisk" className="w-30" />
@@ -57,12 +57,12 @@ export default function ServicesSection() {
 
             <div className="max-w-[1280px] w-full mx-auto relative z-10 flex flex-col items-center">
                 {/* Header Section */}
-                <div className="flex items-center gap-2 text-[14px] font-bold text-zinc-800 tracking-wider mb-2">
+                <div data-aos="fade-up" className="flex items-center gap-2 text-[14px] font-bold text-zinc-800 tracking-wider mb-2">
                     <ChevronsRight className="w-4 h-4 text-[#00A150]" />
                     Services
                     <ChevronsLeft className="w-4 h-4 text-[#00A150]" />
                 </div>
-                <h2 className="text-[36px] font-bold text-[#00A150] mb-12 tracking-tight text-center">
+                <h2 data-aos="fade-up" data-aos-delay="100" className="text-[28px] md:text-[36px] font-bold text-[#00A150] mb-8 md:mb-12 tracking-tight text-center leading-[1.2]">
                     Unleashing Possibilities in Patient Care
                 </h2>
 
@@ -71,14 +71,14 @@ export default function ServicesSection() {
                     {services.map((service, index) => {
                         const isOpen = openIndex === index;
                         return (
-                            <div key={service.id} className="w-full border-b border-[#B4DEC7] flex flex-col bg-transparent overflow-hidden">
+                            <div key={service.id} data-aos="fade-up" data-aos-delay={150 + index * 50} className="w-full border-b border-[#B4DEC7] flex flex-col bg-transparent overflow-hidden">
                                 <button
                                     onClick={() => setOpenIndex(isOpen ? -1 : index)}
-                                    className={`w-full flex items-center text-left transition-all duration-300 py-6 px-1 lg:px-6
+                                    className={`w-full flex items-center text-left transition-all duration-300 py-4 md:py-6 px-2 md:px-6
                     ${isOpen ? "bg-[linear-gradient(90deg,#00A551_62.98%,#BAFFB4_100%)] text-white" : "hover:bg-black/5 text-zinc-900"}
                   `}
                                 >
-                                    <div className="w-[45%] md:w-[35%] font-bold text-[24px] pr-4">
+                                    <div className="w-[80%] md:w-[35%] font-bold text-[18px] md:text-[24px] pr-2 md:pr-4">
                                         {service.id}. {service.title}
                                     </div>
                                     <div className={`hidden md:block w-[55%] text-[16px] pr-12 font-medium leading-relaxed
@@ -86,7 +86,7 @@ export default function ServicesSection() {
                   `}>
                                         {service.description}
                                     </div>
-                                    <div className="w-[10%] flex justify-end">
+                                    <div className="w-[20%] md:w-[10%] flex justify-end">
                                         <div className={`w-9 h-9 rounded-full border flex items-center justify-center transition-colors 
                       ${isOpen ? "border-white/40 bg-[#00A150] " : "border-zinc-400 "}
                     `}>
@@ -115,7 +115,7 @@ export default function ServicesSection() {
                     })}
                 </div>
 
-                <button className="group mt-16 pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[14px] font-semibold flex items-center gap-4 transition-colors shadow-md w-fit">
+                <button data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" className="group mt-10 md:mt-16 pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[14px] font-semibold flex items-center gap-4 transition-colors shadow-md w-fit">
                     Search Specialist
                     <span className="w-7 h-7 rounded-full bg-white text-[#00A150] flex items-center justify-center group-hover:bg-zinc-50 transition-colors shadow-sm">
                         <ChevronRight className="w-4 h-4 ml-0.5" strokeWidth={3} />

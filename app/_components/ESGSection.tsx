@@ -2,9 +2,9 @@ import { ChevronRight, ChevronsRight, ChevronsLeft } from "lucide-react";
 
 export default function ESGSection() {
     return (
-        <section className="relative w-full max-w-[1440px] mx-auto py-24 px-8 flex flex-col md:flex-row gap-16 items-center">
+        <section className="relative w-full max-w-[1440px] mx-auto py-16 md:py-24 px-4 md:px-8 flex flex-col md:flex-row gap-10 md:gap-16 items-center">
             {/* Img Container */}
-            <div className="w-full md:w-[50%] aspect-[4/3] bg-zinc-700 rounded-[2rem] overflow-hidden relative shadow-lg">
+            <div data-aos="fade-right" className="w-full md:w-[50%] aspect-video md:aspect-[4/3] bg-zinc-700 rounded-[1.5rem] md:rounded-[2rem] overflow-hidden relative shadow-lg">
                 {/* Placeholder for the black and white clinical image */}
                 <div className="absolute inset-0 flex items-center justify-center text-zinc-400 bg-zinc-800">
                     <video
@@ -19,13 +19,13 @@ export default function ESGSection() {
             </div>
 
             {/* Content */}
-            <div className="w-full md:w-[50%] flex flex-col justify-center">
+            <div data-aos="fade-left" className="w-full md:w-[50%] flex flex-col justify-center">
                 <div className="flex items-center gap-2 text-[14px] font-bold text-zinc-800 tracking-wider mb-2">
                     <ChevronsRight className="w-4 h-4 text-[#00A150]" />
                     Restoring Lives
                     <ChevronsLeft className="w-4 h-4 text-[#00A150]" />
                 </div>
-                <h2 className="text-[36px] font-bold text-zinc-900 leading-[1.2] tracking-tight mb-6">
+                <h2 className="text-[28px] md:text-[36px] font-bold text-zinc-900 leading-[1.2] tracking-tight mb-4 md:mb-6">
                     Environmental, Social, and Governance (ESG)
                 </h2>
                 <p className="text-[16px] text-zinc-600 mb-4 leading-[1.7]">

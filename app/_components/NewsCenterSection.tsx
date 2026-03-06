@@ -2,15 +2,15 @@ import { ChevronRight, ChevronsRight, ChevronsLeft } from "lucide-react";
 
 export default function NewsCenterSection() {
     return (
-        <section className="relative w-full max-w-[1440px] mx-auto py-24 px-8 flex flex-col md:flex-row gap-16 items-center">
+        <section className="relative w-full max-w-[1440px] mx-auto py-16 md:py-24 px-4 md:px-8 flex flex-col md:flex-row gap-10 md:gap-16 items-center">
             {/* Content Side */}
-            <div className="w-full md:w-[50%] flex flex-col justify-center">
+            <div data-aos="fade-right" className="w-full md:w-[50%] flex flex-col justify-center">
                 <div className="flex items-center gap-2 text-[14px] font-bold text-zinc-800 tracking-wider mb-2">
                     <ChevronsRight className="w-4 h-4 text-[#00A150]" />
                     News Center
                     <ChevronsLeft className="w-4 h-4 text-[#00A150]" />
                 </div>
-                <h2 className="text-[36px] font-bold text-zinc-900 leading-[1.2] tracking-tight mb-8">
+                <h2 className="text-[28px] md:text-[36px] font-bold text-zinc-900 leading-[1.2] tracking-tight mb-6 md:mb-8">
                     Integra LifeSciences Reports<br />
                     Fourth Quarter and Full-Year<br />
                     2025 Financial Results
@@ -28,7 +28,7 @@ export default function NewsCenterSection() {
             </div>
 
             {/* Image Side */}
-            <div className="w-full md:w-[50%] aspect-[4/3] bg-zinc-200 rounded-[2rem] overflow-hidden relative shadow-lg">
+            <div data-aos="fade-left" className="w-full md:w-[50%] aspect-[4/3] bg-zinc-200 rounded-[2rem] overflow-hidden relative shadow-lg">
                 <video
                     src="https://cdn.clinicalvisuals.com/animations/videos/ent/nasal_obstruction/hls.m3u8"
                     autoPlay

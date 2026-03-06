@@ -3,7 +3,7 @@ import { ChevronRight, ChevronsRight, ChevronsLeft } from "lucide-react";
 export default function AboutSection() {
     return (
         <section className="relative overflow-hidden">
-            <div className="absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none z-0 select-none">
+            <div className="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none z-0 select-none">
                 <span
                     className="text-[5vw] font-extrabold text-zinc-100 tracking-tighter leading-none"
                     style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
@@ -11,12 +11,12 @@ export default function AboutSection() {
                     ABOUT US
                 </span>
             </div>
-            <div className="w-full max-w-[1440px] mx-auto flex flex-col md:flex-row pt-16 pb-24 px-8 gap-16 items-center overflow-hidden">
+            <div className="w-full max-w-[1440px] mx-auto flex flex-col lg:flex-row pt-12 md:pt-16 pb-16 md:pb-24 px-4 md:px-8 gap-12 lg:gap-16 items-center overflow-hidden">
                 {/* "ABOUT US" vertical watermark */}
 
 
                 {/* Left side: Image + green box */}
-                <div className="w-full md:w-[45%] relative z-10 shrink-0">
+                <div data-aos="fade-right" className="w-full lg:w-[45%] relative z-10 shrink-0">
                     {/* Main image — rounded corners, portrait ratio */}
                     <div className="w-full rounded-3xl overflow-hidden shadow-lg relative">
                         <img
@@ -27,9 +27,9 @@ export default function AboutSection() {
                     </div>
 
                     {/* Green box — overlaps bottom-right of image */}
-                    <div className="absolute -bottom-8 -right-8 w-56 h-40 bg-[#00A150] rounded-[2rem] border-[12px] border-white z-20 shadow-md flex items-center justify-center gap-3">
-                        <span className="text-white text-[56px] font-bold tracking-tighter leading-none">30+</span>
-                        <span className="text-white text-[15px] font-medium leading-[1.2]">
+                    <div className="absolute -bottom-6 -right-2 md:-bottom-8 md:-right-8 w-44 h-32 md:w-56 md:h-40 bg-[#00A150] rounded-[1.5rem] md:rounded-[2rem] border-[8px] md:border-[12px] border-white z-20 shadow-md flex items-center justify-center gap-2 md:gap-3">
+                        <span className="text-white text-[42px] md:text-[56px] font-bold tracking-tighter leading-none">30+</span>
+                        <span className="text-white text-[12px] md:text-[15px] font-medium leading-[1.2]">
                             Years of<br />Experience
                         </span>
                     </div>
@@ -37,15 +37,15 @@ export default function AboutSection() {
                 </div>
 
                 {/* Right side: Content */}
-                <div className="w-full md:w-[55%] flex flex-col justify-center relative z-10 md:pl-2 lg:pl-4">
+                <div data-aos="fade-left" className="w-full lg:w-[55%] flex flex-col justify-center relative z-10 md:pl-2 lg:pl-4 mt-6 md:mt-0">
                     {/* Eyebrow */}
-                    <div className="flex items-center gap-2 text-[16px] font-extrabold text-[#1F2937] tracking-wide mb-3">
+                    <div className="flex items-center gap-2 text-[14px] md:text-[16px] font-extrabold text-[#1F2937] tracking-wide mb-3">
                         <ChevronsRight className="w-4 h-4 text-[#00A150]" />
                         About Us
                         <ChevronsLeft className="w-4 h-4 text-[#00A150]" />
                     </div>
 
-                    <h2 className="text-[36px] font-bold text-[#0F172A] leading-[1.2] tracking-tight mb-5">
+                    <h2 className="text-[28px] md:text-[36px] font-bold text-[#0F172A] leading-[1.2] tracking-tight mb-4 md:mb-5">
                         Committed to Restoring Lives Through Innovation
                     </h2>
 

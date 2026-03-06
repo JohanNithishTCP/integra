@@ -1,39 +1,16 @@
-"use client";
-
-import { useState } from "react";
-import { ChevronRight, ChevronLeft, ChevronsDown } from "lucide-react";
-
-// Add your video URLs here
-const heroVideos = [
-    "https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8"
-];
+import { ChevronRight, ChevronsDown } from "lucide-react";
 
 export default function Hero() {
-    const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
-
-    const handleVideoEnd = () => {
-        setCurrentVideoIndex((prev) => (prev + 1) % heroVideos.length);
-    };
-
-    const prevSlide = () => {
-        setCurrentVideoIndex((prev) => (prev - 1 + heroVideos.length) % heroVideos.length);
-    };
-
-    const nextSlide = () => {
-        setCurrentVideoIndex((prev) => (prev + 1) % heroVideos.length);
-    };
-
     return (
         <section className="relative w-full h-screen rounded-[2.5rem] overflow-hidden flex items-center justify-center shadow-xl">
             {/* Video Background */}
             <div className="absolute inset-0 bg-[#011B55]">
                 <video
-                    key={currentVideoIndex}
-                    src={heroVideos[currentVideoIndex]}
+                    src="https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8"
                     autoPlay
                     muted
+                    loop
                     playsInline
-                    onEnded={handleVideoEnd}
                     className="absolute inset-0 w-full h-full object-cover z-0"
                 />
                 {/* Dark gradient overlay */}
@@ -42,16 +19,8 @@ export default function Hero() {
 
             {/* Content */}
             <div className="relative z-20 w-full px-6 md:px-12 flex items-center justify-between">
-                {/* Left Arrow */}
-                <button
-                    onClick={prevSlide}
-                    className="w-12 h-12 rounded-full bg-white/10 hover:bg-white/25 backdrop-blur-md flex items-center justify-center text-white transition-colors shadow-sm shrink-0"
-                >
-                    <ChevronLeft className="w-6 h-6 mr-0.5" />
-                </button>
-
                 {/* Text Area */}
-                <div className="flex-1 px-8 md:px-16 max-w-2xl text-left">
+                {/* <div data-aos="fade-up" data-aos-delay="200" className="flex-1 px-8 md:px-16 max-w-2xl text-left">
                     <h1 className="text-4xl md:text-[44px] font-bold leading-[1.2] text-white mb-6 tracking-tight drop-shadow-2xl">
                         Purpose In Motion: Turning<br />
                         Integrity into Impact
@@ -68,37 +37,10 @@ export default function Hero() {
                             <ChevronRight className="w-4 h-4 ml-0.5" strokeWidth={3} />
                         </span>
                     </button>
-                </div>
-
-                {/* Right Arrow */}
-                <button
-                    onClick={nextSlide}
-                    className="w-12 h-12 rounded-full bg-white/10 hover:bg-white/25 backdrop-blur-md flex items-center justify-center text-white transition-colors shadow-sm shrink-0"
-                >
-                    <ChevronRight className="w-6 h-6 ml-0.5" />
-                </button>
+                </div> */}
             </div>
 
-            {/* Slide Dots */}
-            <div className="absolute bottom-14 left-1/2 -translate-x-1/2 flex items-center gap-2 z-20">
-                {heroVideos.map((_, i) => (
-                    <button
-                        key={i}
-                        onClick={() => setCurrentVideoIndex(i)}
-                        className={`rounded-full transition-all duration-300 ${i === currentVideoIndex
-                            ? "w-6 h-2 bg-[#43C056]"
-                            : "w-2 h-2 bg-white/40 hover:bg-white/70"
-                            }`}
-                    />
-                ))}
-            </div>
 
-            {/* Down arrow indicator */}
-            <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex items-center gap-2 text-[#43C056] text-[13px] font-bold tracking-wider cursor-pointer hover:text-[#38A849] transition-colors z-20">
-                <ChevronsDown className="w-4 h-4 animate-bounce" strokeWidth={3} />
-                About Us
-                <ChevronsDown className="w-4 h-4 animate-bounce" strokeWidth={3} />
-            </div>
         </section>
     );
 }
