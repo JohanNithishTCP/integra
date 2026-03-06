@@ -20,7 +20,7 @@ export default function ESGSection() {
 
             {/* Content */}
             <div data-aos="fade-left" className="w-full md:w-[50%] flex flex-col justify-center">
-                <div className="flex items-center gap-2 text-[14px] font-bold text-zinc-800 tracking-wider mb-2">
+                <div className="flex items-center gap-2 text-[16px] font-bold text-zinc-800 tracking-wider mb-2">
                     <ChevronsRight className="w-4 h-4 text-[#00A150]" />
                     Restoring Lives
                     <ChevronsLeft className="w-4 h-4 text-[#00A150]" />
@@ -35,7 +35,7 @@ export default function ESGSection() {
                     Improving the lives of patients around the world is our driving force. Through technologies that transform care, we restore health. Product safety, patient welfare, community relations, and affordability and access matter deeply to Integra and we are laser-focused on continuous improvement in these areas.
                 </p>
 
-                <button className="group mt-2 pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[14px] font-semibold flex items-center gap-4 transition-colors shadow-md w-fit">
+                <button className="group mt-2 pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[16px] font-semibold flex items-center gap-4 transition-colors shadow-md w-fit">
                     Search Specialist
                     <span className="w-7 h-7 rounded-full bg-white text-[#00A150] flex items-center justify-center group-hover:bg-zinc-50 transition-colors shadow-sm">
                         <ChevronRight className="w-4 h-4 ml-0.5" strokeWidth={3} />

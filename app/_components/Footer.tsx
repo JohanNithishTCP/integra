@@ -15,8 +15,11 @@ export default function Footer() {
             <div className="max-w-[1440px] w-full mx-auto relative z-10 flex flex-col md:flex-row gap-16 md:gap-8 justify-between">
                 {/* Left Side - CTA & Newsletter */}
                 <div data-aos="fade-right" className="w-full md:w-[45%] flex flex-col items-start pr-0 md:pr-10">
-                    <h2 className="text-[28px] md:text-[40px] font-bold text-white leading-[1.2] tracking-tight mb-6 md:mb-8 mt-10 md:mt-0">
-                        ENHANCE BEAUTY, BOOST<br />
+                    <div className="flex items-center gap-2 mb-5">
+                        <img src="/logo-white.png" alt="Logo" className="w-40 md:w-48" />
+                    </div>
+                    <h2 className="text-[28px] md:text-[35px] font-bold text-white leading-[1.2] tracking-tight mb-6 md:mb-8 mt-10 md:mt-0">
+                        ENHANCE HEALTH CARE, BOOST<br />
                         CONFIDENCE, START TODAY!
                     </h2>
 
@@ -49,7 +52,7 @@ export default function Footer() {
                         </a>
                     </div>
 
-                    <p className="text-[11px] text-white/50 tracking-wide">
+                    <p className="text-[14px] text-white/50 tracking-wide">
                         Copyright © 2026 Integra. All Rights Reserved
                     </p>
                 </div>
@@ -57,39 +60,39 @@ export default function Footer() {
                 {/* Right Side - Links Grid */}
                 <div data-aos="fade-left" data-aos-delay="200" className="w-full md:w-[55%] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 md:gap-8">
                     <div className="flex flex-col gap-5">
-                        <h4 className="text-[16px] font-bold text-white mb-2">Company</h4>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Careers</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Investor Portal</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Contact</a>
+                        <h4 className="text-[18px] font-bold text-white mb-2">Company</h4>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Careers</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Investor Portal</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Contact</a>
                     </div>
 
                     <div className="flex flex-col gap-5">
-                        <h4 className="text-[16px] font-bold text-white mb-2">Company</h4>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">IFUs and PILs</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Service and Repair</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Investigator Portal</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Biomaterial Partnerships</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Class I Devices - IFUs</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Integra Foundation</a>
+                        <h4 className="text-[18px] font-bold text-white mb-2">Company</h4>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">IFUs and PILs</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Service and Repair</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Investigator Portal</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Biomaterial Partnerships</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Class I Devices - IFUs</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Integra Foundation</a>
                     </div>
 
                     <div className="flex flex-col gap-5 pr-10">
-                        <h4 className="text-[16px] font-bold text-white mb-2">Company</h4>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Integra LifeSciences Grants</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Warranty, Terms and Conditions</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Purchase Order Terms</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Tissue Technologies Blog</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Codman Specialty Surgical Blog</a>
-                        <a href="#" className="text-[12px] text-white/70 hover:text-white transition-colors">Integra Institute</a>
+                        <h4 className="text-[18px] font-bold text-white mb-2">Company</h4>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Integra LifeSciences Grants</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Warranty, Terms and Conditions</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Purchase Order Terms</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Tissue Technologies Blog</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Codman Specialty Surgical Blog</a>
+                        <a href="#" className="text-[14px] text-white/70 hover:text-white transition-colors">Integra Institute</a>
                     </div>
                 </div>
 
                 {/* Logo Bottom Right */}
-                <div data-aos="zoom-in" data-aos-delay="400" className="relative md:absolute mt-8 md:mt-0 md:bottom-0 md:right-10 flex items-center justify-start md:justify-end">
+                {/* <div data-aos="zoom-in" data-aos-delay="400" className="relative md:absolute mt-8 md:mt-0 md:bottom-0 md:right-10 flex items-center justify-start md:justify-end">
                     <div className="flex items-center gap-2">
                         <img src="/logo-white.png" alt="Logo" className="w-40 md:w-48" />
                     </div>
-                </div>
+                </div> */}
             </div>
         </footer>
     );

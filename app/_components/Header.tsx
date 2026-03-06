@@ -4,7 +4,7 @@ export default function Header() {
     return (
         <header data-aos="fade-down" className="relative w-full px-2 md:px-4 mx-auto z-50 pt-2 lg:px-12">
             <div className="hidden lg:flex justify-between px-8 py-2 gap-6 text-[11px] font-semibold text-zinc-500 tracking-wide">
-                <div className="flex justify-start px-8 py-2 gap-6 text-[14px]">
+                <div className="flex justify-start px-8 py-2 gap-6 text-[16px]">
                     <a href="#" className="hover:text-zinc-800 transition-colors">Resources & Support</a>
                     <a href="#" className="hover:text-zinc-800 transition-colors">Careers</a>
                     <a href="#" className="hover:text-zinc-800 transition-colors">Investors</a>
@@ -37,7 +37,7 @@ export default function Header() {
 
                 {/* CTA & Mobile Menu */}
                 <div className="flex items-center gap-3">
-                    <button className="hidden md:block bg-[#43C056] hover:bg-[#38A849] text-white px-7 py-2 rounded-full text-[13px] font-semibold transition-colors">
+                    <button className="hidden md:block bg-[#43C056] hover:bg-[#38A849] text-white px-7 py-2 rounded-full text-[16px] font-semibold transition-colors">
                         Contact Us
                     </button>
                     <button className="lg:hidden p-2 text-zinc-700 hover:text-[#43C056] flex items-center justify-center">

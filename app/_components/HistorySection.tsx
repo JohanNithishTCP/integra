@@ -1,9 +1,9 @@
 export default function HistorySection() {
     const steps = [
-        { num: 1, year: "1989", title: "Initial Consultation", offset: "mt-0", img: "/home/timeline-1.png" },
-        { num: 2, year: "1996", title: "Treatment Planning", offset: "mt-20", img: "/home/timeline-2.png" },
-        { num: 3, year: "1999", title: "Procedure Execution", offset: "mt-36", img: "/home/timeline-3.png" },
-        { num: 4, year: "2001", title: "Recovery Support", offset: "mt-52", img: "/home/timeline-4.png" }
+        { num: 1, year: "1989", title: "Collagen Technology", offset: "mt-0", img: "/home/timeline-1.png" },
+        { num: 2, year: "1996", title: "Dermal Regeneration", offset: "mt-20", img: "/home/timeline-2.png" },
+        { num: 3, year: "1999", title: "Tissue Regeneration", offset: "mt-36", img: "/home/timeline-3.png" },
+        { num: 4, year: "2001", title: "Nerve Guide", offset: "mt-52", img: "/home/timeline-4.png" }
     ];
 
     return (
@@ -17,7 +17,7 @@ export default function HistorySection() {
             </div>
 
             <div className="relative z-10 max-w-[1440px] w-full mx-auto flex flex-col items-center">
-                <h3 data-aos="fade-up" className="text-[14px] font-semibold tracking-wider text-white/90 mb-2 mt-4">
+                <h3 data-aos="fade-up" className="text-[16px] font-semibold tracking-wider text-white/90 mb-2 mt-4">
                     Our History
                 </h3>
                 <h2 data-aos="fade-up" data-aos-delay="100" className="text-[28px] md:text-[36px] font-bold text-white tracking-tight mb-12 md:mb-20 text-center leading-[1.2]">

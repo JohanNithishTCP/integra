@@ -33,7 +33,7 @@ export default function LatestNewsSection() {
 
             <div className="max-w-[1440px] w-full mx-auto relative z-10 flex flex-col items-center">
                 {/* Header */}
-                <div data-aos="fade-up" className="flex items-center gap-2 text-[14px] font-bold text-zinc-800 tracking-wider mb-2">
+                <div data-aos="fade-up" className="flex items-center gap-2 text-[16px] font-bold text-zinc-800 tracking-wider mb-2">
                     <ChevronsRight className="w-4 h-4 text-[#00A150]" />
                     Latest News
                     <ChevronsLeft className="w-4 h-4 text-[#00A150]" />
@@ -69,7 +69,7 @@ export default function LatestNewsSection() {
                 </div>
 
                 {/* Button */}
-                <button data-aos="fade-up" data-aos-offset="0" className="group pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[14px] font-semibold flex items-center gap-4 transition-colors shadow-md">
+                <button data-aos="fade-up" data-aos-offset="0" className="group pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[16px] font-semibold flex items-center gap-4 transition-colors shadow-md">
                     Search Specialist
                     <span className="w-7 h-7 rounded-full bg-white text-[#00A150] flex items-center justify-center group-hover:bg-zinc-50 transition-colors shadow-sm">
                         <ChevronRight className="w-4 h-4 ml-0.5" strokeWidth={3} />

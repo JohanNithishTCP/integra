@@ -57,7 +57,7 @@ export default function ServicesSection() {
 
             <div className="max-w-[1280px] w-full mx-auto relative z-10 flex flex-col items-center">
                 {/* Header Section */}
-                <div data-aos="fade-up" className="flex items-center gap-2 text-[14px] font-bold text-zinc-800 tracking-wider mb-2">
+                <div data-aos="fade-up" className="flex items-center gap-2 text-[16px] font-bold text-zinc-800 tracking-wider mb-2">
                     <ChevronsRight className="w-4 h-4 text-[#00A150]" />
                     Services
                     <ChevronsLeft className="w-4 h-4 text-[#00A150]" />
@@ -115,7 +115,7 @@ export default function ServicesSection() {
                     })}
                 </div>
 
-                <button data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" className="group mt-10 md:mt-16 pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[14px] font-semibold flex items-center gap-4 transition-colors shadow-md w-fit">
+                <button data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" className="group mt-10 md:mt-16 pl-6 pr-1.5 py-1.5 rounded-full bg-[#00A150] hover:bg-[#008A44] text-white text-[16px] font-semibold flex items-center gap-4 transition-colors shadow-md w-fit">
                     Search Specialist
                     <span className="w-7 h-7 rounded-full bg-white text-[#00A150] flex items-center justify-center group-hover:bg-zinc-50 transition-colors shadow-sm">
                         <ChevronRight className="w-4 h-4 ml-0.5" strokeWidth={3} />

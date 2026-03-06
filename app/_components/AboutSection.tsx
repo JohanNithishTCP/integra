@@ -60,7 +60,7 @@ export default function AboutSection() {
                                 <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#00A150" />
                             </svg>
                         </div>
-                        <p className="text-[13px] text-zinc-500 leading-relaxed font-medium">
+                        <p className="text-[16px] text-zinc-500 leading-relaxed font-medium">
                             Our portfolio of highly differentiated gold-standard products and solutions is built on decades of clinical evidence and trusted by healthcare professionals to improve patient outcomes.
                         </p>
                     </div>
@@ -70,7 +70,7 @@ export default function AboutSection() {
                         {/* Purpose */}
                         <div className="flex-1 flex flex-col gap-2">
                             <h3 className="text-zinc-900 font-bold text-[16px]">Our Purpose</h3>
-                            <p className="text-[#3b7c63] font-medium text-[13px] leading-[1.6]">
+                            <p className="text-[#3b7c63] font-medium text-[15px] leading-[1.6]">
                                 Integra is committed to restoring lives through innovative medical technologies that create healthier people.
                             </p>
                         </div>
@@ -82,7 +82,7 @@ export default function AboutSection() {
                         {/* Vision */}
                         <div className="flex-1 flex flex-col gap-2">
                             <h3 className="text-zinc-900 font-bold text-[16px]">Our Vision</h3>
-                            <p className="text-[#3b7c63] font-medium text-[13px] leading-[1.6]">
+                            <p className="text-[#3b7c63] font-medium text-[15px] leading-[1.6]">
                                 Advancing transformational care, delivering impactful innovation, and enriching life moments.
                             </p>
                         </div>
