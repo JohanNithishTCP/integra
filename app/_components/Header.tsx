@@ -32,7 +32,7 @@ export default function Header() {
                     <a href="#" className="flex items-center gap-1 text-[16px] hover:text-[#43C056] transition-colors">
                         Our Company <ChevronDown className="w-3.5 h-3.5 text-zinc-400 font-bold" strokeWidth={3} />
                     </a>
-                    <a href="#" className="hover:text-[#43C056] transition-colors">News</a>
+                    <a href="#" className="hover:text-[#43C056] text-[16px] transition-colors">News</a>
                 </nav>
 
                 {/* CTA & Mobile Menu */}
