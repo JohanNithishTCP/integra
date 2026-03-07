@@ -30,7 +30,7 @@ export default function NewsCenterSection() {
             {/* Image Side */}
             <div data-aos="fade-left" className="w-full md:w-[50%] aspect-[4/3] bg-zinc-200 rounded-[2rem] overflow-hidden relative shadow-lg">
                 <video
-                    src="https://cdn.clinicalvisuals.com/animations/videos/ent/nasal_obstruction/hls.m3u8"
+                    src="https://cdn.clinicalvisuals.com/medical/integralife/landingpage/integralife_02.webm"
                     autoPlay
                     muted
                     loop
