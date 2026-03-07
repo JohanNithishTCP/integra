@@ -4,8 +4,9 @@ import { useState } from "react";
 import { ChevronRight, ChevronsDown } from "lucide-react";
 
 const bannerVideos = [
-    "https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8",
-    "https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8"
+    "https://cdn.clinicalvisuals.com/medical/integralife/landingpage/integralife_03.webm",
+    "https://cdn.clinicalvisuals.com/medical/integralife/landingpage/integralife_02.webm",
+    "https://cdn.clinicalvisuals.com/medical/integralife/landingpage/integralife_01.webm"
 ];
 
 export default function Hero() {
