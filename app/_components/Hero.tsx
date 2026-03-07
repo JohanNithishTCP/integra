@@ -1,16 +1,31 @@
+"use client";
+
+import { useState } from "react";
 import { ChevronRight, ChevronsDown } from "lucide-react";
 
+const bannerVideos = [
+    "https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8",
+    "https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8"
+];
+
 export default function Hero() {
+    const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
+
+    const handleVideoEnd = () => {
+        setCurrentVideoIndex((prevIndex) => (prevIndex + 1) % bannerVideos.length);
+    };
+
     return (
         <section className="relative w-full h-screen rounded-[2.5rem] overflow-hidden flex items-center justify-center shadow-xl">
             {/* Video Background */}
             <div className="absolute inset-0 bg-[#011B55]">
                 <video
-                    src="https://cdn.clinicalvisuals.com/animations/videos/ent/sinusitis/hls.m3u8"
+                    key={currentVideoIndex}
+                    src={bannerVideos[currentVideoIndex]}
                     autoPlay
                     muted
-                    loop
                     playsInline
+                    onEnded={handleVideoEnd}
                     className="absolute inset-0 w-full h-full object-cover z-0"
                 />
                 {/* Dark gradient overlay */}
